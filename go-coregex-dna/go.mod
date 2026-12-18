@@ -2,7 +2,7 @@ module go-coregex-dna
 
 go 1.27.1
 
-require github.com/coregx/coregex v0.12.31-0.20261218202712-45da6c6722f0
+require github.com/coregx/coregex v0.12.31-0.20261218204856-437cf91b7ae6
 
 require (
 	github.com/coregx/ahocorasick v0.3.1 // indirect
