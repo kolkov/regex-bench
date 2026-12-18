@@ -2,7 +2,7 @@ module go-coregex-extreme
 
 go 1.27.1
 
-require github.com/coregx/coregex v0.12.31-0.20261218200536-292fac7096ad
+require github.com/coregx/coregex v0.12.31-0.20261218202712-45da6c6722f0
 
 require (
 	github.com/coregx/ahocorasick v0.3.1 // indirect

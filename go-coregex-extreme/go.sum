@@ -1,6 +1,6 @@
 github.com/coregx/ahocorasick v0.3.1 h1:1kG0szrBH+HBUaG6bRm2TWdJ+x6yJivmBsv6dfzk7ss=
 github.com/coregx/ahocorasick v0.3.1/go.mod h1:SDcS9KTiwLP8FHNpYSO3Q3mRqrK8SYJAYpygrhcIils=
-github.com/coregx/coregex v0.12.31-0.20261218200536-292fac7096ad h1:HWbqGf/5p9NpJ+153QzJnpjf4MuaaUT31lpNGfOtAnc=
-github.com/coregx/coregex v0.12.31-0.20261218200536-292fac7096ad/go.mod h1:cxtju45YS8xKjWrkeOGLilFnfb1n+50yVQfWPcBqYso=
+github.com/coregx/coregex v0.12.31-0.20261218202712-45da6c6722f0 h1:HwC6aJNLBfD9caY/pf2U5sCjHk6jfK4/75Pu+VZOp4w=
+github.com/coregx/coregex v0.12.31-0.20261218202712-45da6c6722f0/go.mod h1:cxtju45YS8xKjWrkeOGLilFnfb1n+50yVQfWPcBqYso=
 golang.org/x/sys v0.49.0 h1:XbzkgYJHdqh/8m2Uu0W/dQv8nktxx4BFHp1M0gROTXA=
 golang.org/x/sys v0.49.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
